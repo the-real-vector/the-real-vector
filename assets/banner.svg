@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+<title id="title">Vector project</title><desc id="desc">Three arrows forming a geometric V beside the project name.</desc>
+<rect width="640" height="180" rx="16" fill="#111827"/>
+<g fill="none" stroke-linecap="round" stroke-width="9"><path d="M45 45 L115 135 L187 45" stroke="#60a5fa"/><path d="M115 135 L115 45" stroke="#34d399"/><path d="M115 45 L104 58 M115 45 L126 58" stroke="#34d399"/></g>
+<text x="230" y="110" font-family="sans-serif" font-size="57" font-weight="bold" fill="#f9fafb">VECTOR</text>
+</svg>
