@@ -1,11 +1,13 @@
 # Changelog
 
-## \[0.3.0] - Puzzle layer
+## \[0.4.0] - Final test
+* Did final tests for maps
+* Vector values: 43 North, 47 West
+* Results: Got correct location
 
+## \[0.3.0] - Puzzle layer
 * Added a legacy data fragment and a route reference.
 * No secret can survive Bletchley.
-
-
 
 ## \[0.2.0] - Identity
 
