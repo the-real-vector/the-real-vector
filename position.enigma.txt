@@ -1,0 +1,3 @@
+# old encoded destination/random stuff
+# Decode using the configuration obtained from data.enc.txt.
+# Ciphertext: FNPSE QCHOW ZEXFD TWWQY SBYKN NGWEF QWDXW CFSRQ QMAAI YVFJN JHYSQ NBWNY ICVUI GUXEE AEVRQ KSWNR LOMDG BKYOZ AEZNU BWCPS UNYKK RKFYA RON
