@@ -1,5 +1,9 @@
 # Changelog
 
+## \[0.5.0] - Final finished state 
+* Finished it, prob. won't change it anymore have fun using it
+* Don't forget the **VECTOOR** *:D*
+
 ## \[0.4.0] - Final test
 * Did final tests for maps
 * Vector values: 43 North, 47 West
